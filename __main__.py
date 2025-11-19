@@ -5,7 +5,8 @@ import pulumi_aws as aws
 
 # Create a DynamoDB table with best practices
 table = aws.dynamodb.Table(
-    "app-table",
+    "neo-demo-table",
+    name="Neo-demo",  # Physical table name
     attributes=[
         {
             "name": "id",
